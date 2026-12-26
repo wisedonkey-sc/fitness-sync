@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:30:18.589571",
+  "generated_at": "2026-12-26T18:14:57.048585",
   "date": "2026-12-26",
   "oura": {
     "today": {
@@ -14,8 +14,8 @@
       "sleep_hrv_rmssd": 42.0,
       "sleep_lowest_hr": 51,
       "sleep_efficiency": 73.5,
-      "steps": 4767,
-      "active_calories": 230,
+      "steps": 5505,
+      "active_calories": 281,
       "spo2_avg": null
     },
     "yesterday": {
