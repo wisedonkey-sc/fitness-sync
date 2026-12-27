@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-27T03:01:29.753739",
+  "generated_at": "2026-12-27T06:13:48.686043",
   "date": "2026-12-27",
   "oura": {
     "today": {
-      "readiness_score": 67,
+      "readiness_score": 68,
       "readiness_hrv_balance": 73,
       "readiness_temp_contrib": 100,
-      "sleep_score": 60,
-      "sleep_total_hr": 4.46,
-      "sleep_deep_hr": 0.47,
-      "sleep_rem_hr": 1.01,
-      "sleep_light_hr": 2.98,
-      "sleep_hrv_rmssd": 39.0,
+      "sleep_score": 68,
+      "sleep_total_hr": 6.7,
+      "sleep_deep_hr": 0.62,
+      "sleep_rem_hr": 1.9,
+      "sleep_light_hr": 4.18,
+      "sleep_hrv_rmssd": 40.0,
       "sleep_lowest_hr": 50,
-      "sleep_efficiency": 56.5,
-      "steps": 99,
-      "active_calories": 6,
+      "sleep_efficiency": 50.5,
+      "steps": 694,
+      "active_calories": 37,
       "spo2_avg": null
     },
     "yesterday": {
