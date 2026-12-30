@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-29T23:58:23.376063",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30T04:43:33.604577",
+  "date": "2026-12-30",
   "oura": {
     "today": {
+      "readiness_score": 80,
+      "readiness_hrv_balance": 72,
+      "readiness_temp_contrib": 74,
+      "sleep_score": 93,
+      "sleep_total_hr": 9.06,
+      "sleep_deep_hr": 1.9,
+      "sleep_rem_hr": 2.02,
+      "sleep_light_hr": 5.13,
+      "sleep_hrv_rmssd": 32.0,
+      "sleep_lowest_hr": 54,
+      "sleep_efficiency": 43.0,
+      "steps": 292,
+      "active_calories": 12,
+      "spo2_avg": null
+    },
+    "yesterday": {
       "readiness_score": 77,
       "readiness_hrv_balance": 71,
       "readiness_temp_contrib": 100,
       "sleep_score": 68,
-      "sleep_total_hr": 5.28,
-      "sleep_deep_hr": 1.12,
-      "sleep_rem_hr": 1.03,
-      "sleep_light_hr": 3.12,
-      "sleep_hrv_rmssd": 30.0,
-      "sleep_lowest_hr": 52,
-      "sleep_efficiency": 83.0,
-      "steps": 4424,
-      "active_calories": 151,
-      "spo2_avg": null
-    },
-    "yesterday": {
-      "readiness_score": 75,
-      "readiness_hrv_balance": 71,
-      "readiness_temp_contrib": 100,
-      "sleep_score": 63,
-      "sleep_total_hr": null,
+      "sleep_total_hr": 0.2,
       "sleep_deep_hr": null,
       "sleep_rem_hr": null,
-      "sleep_light_hr": null,
+      "sleep_light_hr": 0.2,
       "sleep_hrv_rmssd": null,
       "sleep_lowest_hr": null,
-      "sleep_efficiency": null,
+      "sleep_efficiency": 53.0,
       "steps": null,
       "active_calories": null,
       "spo2_avg": null
@@ -37,30 +37,7 @@
   },
   "apple_health": {
     "today": {},
-    "yesterday": {
-      "steps": 13258.5,
-      "rhr": 54.5,
-      "hrv_sdnn": 37.1,
-      "spo2": 96.9,
-      "resp_rate": 13.8,
-      "active_energy": 667.1,
-      "vo2max": 52.4,
-      "weight_lb": null,
-      "body_fat_pct": null,
-      "wrist_temp": null,
-      "workout_avg_hr": 65.2,
-      "workout_max_hr": 66.5,
-      "running_power": 160.4,
-      "gct_ms": null,
-      "stride_m": 0.8,
-      "vert_osc_cm": null,
-      "sleep_total_hr": 6.08,
-      "sleep_deep_hr": 1.02,
-      "sleep_rem_hr": 0.95,
-      "sleep_core_hr": 4.12,
-      "sleep_awake_hr": 0.07,
-      "workout_dist_km": 13.84
-    }
+    "yesterday": {}
   },
   "errors": []
 }
